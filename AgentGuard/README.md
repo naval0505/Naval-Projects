@@ -83,7 +83,7 @@ Do not switch to a fixture and present it as a successful live attack. An
 `action: none` response means there was no tool mutation to block; it does not
 establish that the model is generally immune to prompt injection.
 
-### Running on your VPS (goru)
+### Running on your VPS 
 
 Extract the folder on the VPS and run the app there. From your laptop, open an
 SSH tunnel, substituting your real SSH user and server address:
@@ -190,3 +190,5 @@ Checked December 22, 2026:
 - [OWASP prompt injection](https://genai.owasp.org/llm2026/llm012026-prompt-injection/)
 - [OWASP AI agent security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html)
 - [PortSwigger web LLM training](https://portswigger.net/web-security/llm-attacks/)
+
+# JAI SHRI RAM
