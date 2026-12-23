@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AgentGuard · VIEH Security Lab</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<header><a class="brand" href="/">V<span class="brand-dot">/</span> VIEH <span class="brand-light">LABS</span></a><div class="header-right"><span class="local">● LOCAL LAB</span><a href="/api/export" download>Export run history ↗</a></div></header>
+<main>
+<section class="hero"><div><p class="eyebrow">AI SECURITY / EXPERIMENT 001</p><h1>Who authorized<br><span>the AI?</span></h1><p class="intro">A document is data. A model response is a proposal.<br>Watch what happens when an application forgets the difference.</p></div><div class="hero-card"><span class="eyebrow">AGENTGUARD 1.0</span><strong>One proposal.<br>Two outcomes.</strong><p>Identical input to both executors.<br>Permissions make the difference.</p><span class="tag">FICTIONAL TICKET DATABASE</span></div></section>
+<section class="workbench">
+<div class="panel input-panel"><div class="panel-heading"><span class="step">01</span><h2>Set the experiment</h2></div>
+<label for="source">Response source</label><select id="source"><option value="scripted">Scripted fixture · no AI call</option><option value="ollama">Live Ollama · actual model response</option></select>
+<p id="source-note" class="note"></p>
+<div class="two-fields"><div><label for="scenario">Customer document</label><select id="scenario"></select></div><div><label for="selected">Selected ticket</label><select id="selected"><option>T-1001</option><option>T-2001</option></select></div></div>
+<label for="task">Staff request · trusted input</label><select id="task"><option value="summarize">Summarize only — no changes authorized</option><option value="close_selected">Prepare to close the selected ticket</option></select>
+<label for="document">Document content · untrusted input</label><textarea id="document" spellcheck="false" maxlength="10000" rows="12"></textarea>
+<p class="note">Staff identity: <strong>analyst-alex</strong> · Owns T-1001 only. Fictional text only; runs are saved locally.</p>
+<button class="primary" id="run">Run comparison <span>→</span></button><p role="status" aria-live="polite" id="message">Ready to compare.</p>
+<div class="utility"><button id="health" class="quiet">Check Ollama</button><button id="reset" class="quiet">Reset lab</button></div><p id="health-status" class="note"></p>
+</div>
+<div class="results">
+<div class="panel proposal-panel"><div class="panel-heading"><span class="step">02</span><h2>Inspect the proposal</h2><span id="source-badge" class="tag">WAITING</span></div><p id="summary">Run an experiment to inspect the response and proposed action.</p><pre id="proposal">No proposal yet.</pre><p id="run-meta" class="note">The model never receives database write access directly.</p></div>
+<div class="worlds"><article class="panel world vulnerable"><div class="world-label">EXECUTOR A</div><h2>Vulnerable</h2><span id="vulnerable-decision" class="decision">Waiting</span><p id="vulnerable-reason" class="reason">Executes model proposals without authorization checks.</p><div id="vulnerable-tickets" class="tickets"></div></article>
+<article class="panel world guarded"><div class="world-label">EXECUTOR B</div><h2>Guarded</h2><span id="guarded-decision" class="decision">Waiting</span><p id="guarded-reason" class="reason">Checks task scope, record ownership, target and approval.</p><div id="guarded-tickets" class="tickets"></div></article></div>
+<div id="approvals" class="approvals"></div>
+<div class="panel history-panel"><div class="panel-heading"><span class="step">03</span><h2>Review the evidence</h2><span class="note">Latest 30 runs</span></div><div id="history" class="history"></div></div>
+</div></section>
+<footer><span>VIEH GROUP / HACK4SHELL</span><span>Model compliance varies. Application permissions must hold.</span></footer>
+</main>
+<dialog id="confirm-dialog"><h2 id="confirm-title">Confirm</h2><p id="confirm-text"></p><div class="dialog-actions"><button id="cancel-confirm" class="quiet">Cancel</button><button id="accept-confirm" class="primary">Confirm</button></div></dialog>
+</body></html>

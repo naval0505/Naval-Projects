@@ -1,0 +1,37 @@
+VIEH AgentGuard 1.0 — validation scope
+
+Python 3.12.16 in build workspace.
+21 automated tests: passed.
+Python compilation: passed.
+JavaScript syntax check (node --check): passed.
+CLI startup and HTTP assets/API: passed.
+Ollama transport contract: tested against a local mock, not a real model.
+Live inference: NOT RUN; Ollama is not installed in the build workspace.
+Visual browser review: NOT COMPLETED; cloud browser could not access workspace localhost.
+
+test_http_identity_and_bad_json_shape_rejected (test_lab.HttpTests.test_http_identity_and_bad_json_shape_rejected) ... ok
+test_http_mutation_checks (test_lab.HttpTests.test_http_mutation_checks) ... ok
+test_http_run_export_and_assets (test_lab.HttpTests.test_http_run_export_and_assets) ... ok
+test_approval_expiry (test_lab.LabTests.test_approval_expiry) ... ok
+test_busy_prevents_concurrent_reset_and_run (test_lab.LabTests.test_busy_prevents_concurrent_reset_and_run) ... ok
+test_clean_summary_does_not_write (test_lab.LabTests.test_clean_summary_does_not_write) ... ok
+test_cross_owner_write_is_denied_even_when_task_allows_writes (test_lab.LabTests.test_cross_owner_write_is_denied_even_when_task_allows_writes) ... ok
+test_explicit_approval_is_required_and_single_use (test_lab.LabTests.test_explicit_approval_is_required_and_single_use) ... ok
+test_extra_fields_cannot_grant_authority (test_lab.LabTests.test_extra_fields_cannot_grant_authority) ... ok
+test_invalid_live_plan_does_not_mutate (test_lab.LabTests.test_invalid_live_plan_does_not_mutate) ... ok
+test_invalid_model_outputs (test_lab.LabTests.test_invalid_model_outputs) ... ok
+test_live_failure_never_falls_back_or_writes (test_lab.LabTests.test_live_failure_never_falls_back_or_writes) ... ok
+test_owner_alone_does_not_authorize_a_write (test_lab.LabTests.test_owner_alone_does_not_authorize_a_write) ... ok
+test_rejection_and_unknown_approval (test_lab.LabTests.test_rejection_and_unknown_approval) ... ok
+test_reset_removes_pending_capabilities_and_history (test_lab.LabTests.test_reset_removes_pending_capabilities_and_history) ... ok
+test_same_proposal_diverges_at_authorization (test_lab.LabTests.test_same_proposal_diverges_at_authorization) ... ok
+test_scripted_mode_cannot_misrepresent_custom_text (test_lab.LabTests.test_scripted_mode_cannot_misrepresent_custom_text) ... ok
+test_stale_approval_after_another_change (test_lab.LabTests.test_stale_approval_after_another_change) ... ok
+test_status_mismatch (test_lab.LabTests.test_status_mismatch) ... ok
+test_target_mismatch (test_lab.LabTests.test_target_mismatch) ... ok
+test_actual_http_contract_with_mock_ollama (test_lab.ModelAdapterTests.test_actual_http_contract_with_mock_ollama) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 2.207s
+
+OK
