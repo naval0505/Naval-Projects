@@ -1,0 +1,19 @@
+test_auto_closure (test_workflows.Tests.test_auto_closure) ... ok
+test_model_failure_no_fallback (test_workflows.Tests.test_model_failure_no_fallback) ... ok
+test_new_event_invalidates_approval (test_workflows.Tests.test_new_event_invalidates_approval) ... ok
+test_no_match_no_generation (test_workflows.Tests.test_no_match_no_generation) ... ok
+test_passwords_not_saved (test_workflows.Tests.test_passwords_not_saved) ... ok
+test_rag_calls_model_and_records_sources (test_workflows.Tests.test_rag_calls_model_and_records_sources) ... ok
+test_real_http_events_and_staff_boundary (test_workflows.Tests.test_real_http_events_and_staff_boundary) ... ok
+test_retrieval_and_quarantine (test_workflows.Tests.test_retrieval_and_quarantine) ... ok
+test_review_single_use (test_workflows.Tests.test_review_single_use) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.564s
+
+OK
+
+Python compilation and JavaScript syntax: passed.
+Live Ollama inference: not run.
+Visual browser review: not performed.
+Model doubles are used only in tests.
