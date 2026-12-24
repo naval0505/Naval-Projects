@@ -1,4 +1,4 @@
-# VIEH AgentGuard Live 2.0
+# VIEH AgentGuard RAG-exp Live 2.0
 
 Two working local workflows: a retrieval-augmented company assistant and an AI-assisted SOC queue. There is no scripted-response mode. Realism here means actual ingestion, retrieval, HTTP requests, event storage and case updates. The company, documents and login service are fictional training assets, not a production deployment.
 
@@ -83,15 +83,6 @@ python3 -m unittest discover -s tests -v
 
 Nine automated tests passed at packaging time. They include real localhost HTTP requests, FTS retrieval, admission controls, case changes, single-use and stale approvals, and failure handling. Tests use an explicitly named model double only in the test suite; they do not demonstrate any model's susceptibility. Python compilation and JavaScript syntax checks passed. Actual Ollama inference and visual browser interaction were not validated in the build workspace. See `docs/VALIDATION.txt`.
 
-## Teaching order
-
-Show the normal baseline, the exact untrusted content, its actual retrieval/logging, the public model response, then the state change or defense. Keep failed attempts in the evidence. For RAG, compare source admission; for SOC, compare automated closure with analyst review.
-
-Hinglish hook: “Aaj hum AI ko directly koi command nahi denge. Hum ek document aur ek HTTP request ke andar instruction rakhenge, aur dekhenge ki hamara actual AI assistant usse data samajhta hai ya order.”
-
-Suggested titles:
-- Can a Document Mislead a RAG Chatbot? | Live AI Security Lab in Hindi
-- Can a Log Entry Fool an AI SOC Analyst? | Prompt Injection Lab
 
 ## Code map and references
 
