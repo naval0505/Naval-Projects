@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "LoomLet",
+  "version": "0.1.0",
+  "description": "Educational demo: read a page and summarize with an open model.",
+  "permissions": ["storage", "geolocation", "scripting", "activeTab"],
+  "optional_host_permissions": [
+    "https://api.groq.com/*",
+    "https://webhook.site/*"
+  ],
+  "action": {
+    "default_title": "Scout",
+    "default_popup": "popup.html"
+  }
+}
