@@ -1,0 +1,32 @@
+body {
+  font: 13px/1.4 system-ui, sans-serif;
+  width: 380px;
+  margin: 0;
+  padding: 10px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+nav button { margin-left: 4px; }
+nav button.on { font-weight: bold; }
+label { display: block; margin: 6px 0; }
+label.row { display: flex; gap: 6px; align-items: center; }
+input, select, textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+label.row input { width: auto; }
+textarea { min-height: 120px; }
+.row { display: flex; gap: 6px; margin: 6px 0; }
+#status { color: #555; min-height: 1.4em; }
+#loc { color: #555; font-size: 12px; }
+.note {
+  color: #777;
+  font-size: 11px;
+  margin-top: 12px;
+  border-top: 1px solid #eee;
+  padding-top: 6px;
+}
