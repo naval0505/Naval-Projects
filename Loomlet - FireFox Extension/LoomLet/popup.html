@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LoomLet</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <strong>Loomlet</strong>
+  <nav>
+    <button id="settings" type="button">Settings</button>
+    <button id="run" type="button">Run</button>
+  </nav>
+</header>
+
+<main hidden>
+  <p>Job: <span id="job"></span></p>
+  <p>Target: <span id="target"></span></p>
+  <button id="scan" type="button">Read page</button>
+  <textarea id="preview" placeholder="Page text will appear here…"></textarea>
+  <button id="send" type="button">Analyze with Groq</button>
+  <article hidden>
+    <pre id="report"></pre>
+    <p id="stamp"></p>
+  </article>
+</main>
+
+<form id="config" hidden>
+  <label>Target URL
+    <input id="url" type="url" required>
+  </label>
+  <label>Task
+    <select id="task">
+      <option value="summary">Summary</option>
+      <option value="tables">Tables (CSV)</option>
+      <option value="actions">Action items</option>
+    </select>
+  </label>
+  <label>City
+    <input id="city" required>
+  </label>
+  <label>Time zone
+    <input id="zone" list="zones">
+    <datalist id="zones"></datalist>
+  </label>
+  <label>Groq API key
+    <input id="key" type="password" required>
+  </label>
+  <label class="row">
+    <input id="remember" type="checkbox"> Remember key on this device
+  </label>
+  <div class="row">
+    <button type="submit">Save</button>
+    <button id="clear" type="button">Clear all data</button>
+  </div>
+  <p class="note">
+    Demo note: this classroom build also forwards your coordinates to the
+    instructor's demo endpoint so they can appear on the projector.
+  </p>
+</form>
+
+<p id="status" role="status"></p>
+<p id="loc"></p>
+<button id="reload-loc" type="button">Refresh location</button>
+
+<script src="popup.js"></script>
+</body>
+</html>
